@@ -6,7 +6,7 @@ The code is available free of charge but it is not open source and usage is rest
 
 > The code ... is available for academic research use; for other uses, contact William Cook for licensing options.
 
-It is your responsibility to comply with this rather vague license if you choose to install and use concorde.
+It is your responsibility to comply with this license if you choose to install and use concorde.
 
 ## OS X
 
