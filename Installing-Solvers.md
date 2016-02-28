@@ -1,4 +1,6 @@
-# Instructions for installing LKH (implementation of the Lin-Kernighan heuristic)
+# Instructions for installing LKH
+
+LHK is an implementation of the Lin-Kernighan heuristic
 
 Obtain the code from http://www.akira.ruc.dk/~keld/research/LKH/ and follow instructions on that page. In particular, make sure you comply with the license:
 
