@@ -1,3 +1,19 @@
+# Instructions for installing LKH (implementation of the Lin-Kernighan heuristic)
+
+Obtain the code from http://www.akira.ruc.dk/~keld/research/LKH/ and follow instructions on that page. In particular, make sure you comply with the license:
+
+> This code is distributed for research use. The author reserves all rights to the code.
+
+To install on Unix/Linux/BSD/OSX:
+    
+    wget http://www.akira.ruc.dk/~keld/research/LKH/LKH-2.0.7.tgz
+    tar xvfz LKH-2.0.7.tgz
+    cd LKH-2.0.7
+    make
+
+An executable file called LKH will now be available in the directory LKH-2.0.7. You can symlink this 
+`/usr/local/bin` or copy anywhere on your `PATH`
+
 # Instructions for installing Concorde
 
 http://www.math.uwaterloo.ca/tsp/concorde/index.html
